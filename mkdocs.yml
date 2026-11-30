@@ -1,5 +1,5 @@
 site_name: Energy Market Optimization in Python
-site_description: Market clearing, stochastic offering, chance constraints and decomposition — built in C# with HiGHS and FICO Xpress
+site_description: Market clearing, stochastic offering, chance constraints and decomposition — built in python with HiGHS and FICO Xpress
 repo_url: https://github.com/shankarkarki/energy-market-optimization
 theme:
   name: material
