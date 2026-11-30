@@ -1,0 +1,26 @@
+[project]
+name = "emo"
+version = "0.1.0"
+description = "Energy market optimization: market clearing, stochastic offering, chance constraints, decomposition"
+requires-python = ">=3.11"
+dependencies = [
+    "pyomo>=6.7",
+    "highspy>=1.7",
+    "xpress>=9.4",
+    "pandas>=2.0",
+    "numpy>=1.26",
+    "matplotlib>=3.8",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "mkdocs<2", "mkdocs-material"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

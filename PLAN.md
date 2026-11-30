@@ -90,7 +90,7 @@ expected shortfall (out-of-sample); discuss trade-off.
 ## Day 6 — Advanced course I
 - Unit commitment MILP on 24-bus, 1 week (min up/down, start-up cost, ramping).
 - Pricing: fix binaries → LP duals; check cost recovery; compute uplift.
-- **Solver lab** (Xpress where size allows, else HiGHS): 1-bin vs 3-bin formulation;
+- **Solver lab** (Xpress via `xpress_direct` where size allows, else HiGHS; Xpress controls set through Pyomo solver options): 1-bin vs 3-bin formulation;
   DEFAULTALG dual/barrier, CROSSOVER; CUTSTRATEGY; HEUREMPHASIS; MIPRELSTOP; threads;
   Xpress tuner. Table: setting → solve time, gap, nodes.
 - Two-stage stochastic market clearing (DA + RT, wind scenarios) vs sequential deterministic:
