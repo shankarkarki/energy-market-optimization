@@ -1,0 +1,17 @@
+# Course material — keep local, do not publish
+assignments/
+
+# .NET
+bin/
+obj/
+*.user
+.vs/
+
+# Python / docs
+__pycache__/
+.venv/
+site/
+
+# Solver licences
+*.lic
+xpauth.xpr
